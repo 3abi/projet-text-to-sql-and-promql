@@ -1,0 +1,6 @@
+{
+  "up": [{"instance": "localhost:9090", "value": 1}],
+  "rate(node_cpu_seconds_total[1m])": [{"cpu": "0", "value": 0.05}],
+  "node_memory_Active_bytes": [{"value": 123456789}],
+  "node_disk_io_time_seconds_total": [{"value": 456.12}]
+}
